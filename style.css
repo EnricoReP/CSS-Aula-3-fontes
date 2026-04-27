@@ -1,0 +1,44 @@
+/*Fonte importada do google muito daora que eu achei, na primeira linha pra não perder o código 👍👍👍*/
+/*Fontes do mine*/
+@import url('https://fonts.cdnfonts.com/css/minecrafter-alt');
+
+/*Fontes do Mario*/
+@import url('https://fonts.cdnfonts.com/css/chlorinap');
+
+/*Fontes do Google*/
+@import url('https://fonts.googleapis.com/css2?family=Pacifico&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Michroma&display=swap');
+/*reset basico*/
+
+*{
+    box-sizing: border-box; /*Ativar o box model*/
+    margin: 0%; /*Coloca o tamanho de margem em zero*/
+    padding: 0%; /*Coloca o preenchimento em zero*/
+}
+
+h1{
+    font-family: "Michroma", sans-serif;
+  font-weight: 400;
+  font-style: normal; /*Mudar fonte 🤙🤙🤙*/
+  font-size: 60px;
+  text-align: center;
+}
+
+p{
+    font-family: "Pacifico", cursive;
+    font-weight: 400;
+    font-style: normal;
+    text-align: center;
+}
+
+h2{
+    font-family: 'Chlorinap', sans-serif;
+    font-family: 'Super Mario Bros.', sans-serif;
+    text-align: center;
+}
+
+#otafonte{
+    font-family: 'Minecrafter Alt', sans-serif;
+    font-family: 'Minecrafter', sans-serif;
+    text-align: center;
+}
